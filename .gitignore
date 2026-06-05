@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/carecall.json
+backend/env
+
+# Environment variables - NEVER push this
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Mac
+.DS_Store
